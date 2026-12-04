@@ -1,0 +1,13 @@
+{
+  "name": "ch5-5-1-nodejs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example1": "node src/example1-embedding-api.mjs",
+    "example2": "node src/example2-cosine-similarity.mjs"
+  },
+  "dependencies": {
+    "openai": "^4.0.0"
+  }
+}

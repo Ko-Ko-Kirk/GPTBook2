@@ -1,0 +1,15 @@
+[project]
+name = "codex-automation-examples"
+version = "0.1.0"
+description = "Chapter 7 Codex Hooks and GitHub Action tests"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<10",
+    "pyyaml>=6,<7",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

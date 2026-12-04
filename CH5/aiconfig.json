@@ -1,0 +1,9 @@
+{
+    "foundry": {
+        "endpoint": "your_endpoint_here",
+        "aoai_endpoint": "your_aoai_endpoint_here",
+        "apiKey": "your_api_key_here",
+        "chat_deploy_name": "gpt-5.5",
+        "embedding_deploy_name": "text-embedding-3-large"
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "openai": "6.46.0"
+  }
+}

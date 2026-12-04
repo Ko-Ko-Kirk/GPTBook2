@@ -1,0 +1,11 @@
+請只讀取目前專案，不要修改任何檔案。
+
+請實際執行：
+1. uv run pytest -q
+2. rg -n "estimated_word_count|estimate_word_count" app.py tests/test_app.py README.md
+
+請使用臺灣繁體中文回報：
+- 測試結果。
+- app.py 的 response 欄位、估算函式與回傳值位置。
+- tests/test_app.py 與 README.md 的對應位置。
+- 明確標示「未修改任何檔案」。

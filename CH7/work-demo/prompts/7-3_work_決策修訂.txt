@@ -1,0 +1,22 @@
+我已經檢查第一版規格，請依下面的產品決策修訂原本兩個檔案：
+
+1. 端點使用 POST /summarize，request 與 response 都使用 UTF-8 JSON。
+2. text 去除前後空白後不可為空；原始輸入最多 10,000 個 Python 字元。
+3. input_characters 使用 Python len(text) 計算，包含空白、換行與標點。
+4. 輸入驗證失敗使用 FastAPI 預設 422。
+5. 缺少 API key 時回傳 503，detail 為「摘要服務尚未設定。」
+6. 上游摘要失敗時回傳 502，detail 為「摘要服務暫時無法使用。」
+7. 摘要是一段臺灣繁體中文；Responses API 的 max_output_tokens 設為 500，包含可見文字與 reasoning tokens。
+8. 應用程式不建立資料庫，也不把原文寫入應用程式 log。
+9. 瀏覽器驗收使用 FastAPI 自動產生的 /docs Swagger UI。
+10. 單元測試指令是 uv run pytest -q；真實 smoke test 指令是 uv run python -m scripts.smoke_openai。
+
+請更新 AI摘要工具需求規格.md 與 AI摘要工具驗收清單.csv：
+
+- 把上述決策寫入正式規格與驗收項目。
+- 已解決的項目移出「未決問題」。
+- 保留仍然沒有決定的問題，不要自行補完。
+- 清楚區分「附件原始需求」與「這次人工確認的產品決策」。
+- 使用臺灣繁體中文，不要使用簡體中文。
+- 不要開始寫程式，也不要修改附件原始檔。
+- 完成後停下來等我檢查。

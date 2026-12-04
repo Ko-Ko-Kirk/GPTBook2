@@ -1,0 +1,7 @@
+請只做唯讀驗證，不要修改任何檔案。
+
+1. 執行 uv run pytest -q。
+2. 回報實際測試結果。
+3. 確認輸出沒有 deprecated warning。
+4. 不要執行真實 smoke test，不要使用 API key。
+5. 使用臺灣繁體中文。
