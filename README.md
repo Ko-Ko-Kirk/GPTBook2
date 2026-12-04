@@ -12,7 +12,7 @@
 
 出版日期：2026 年 10 月
 
-書籍連結：待補充
+書籍連結：[天瓏圖書](https://www.tenlong.com.tw/products/9786264146371)
 
 
 ## Authors
